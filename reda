@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M.Reda Shop</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f4f4;
+    }
+    header {
+      background-color: #222;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #444;
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+    .section {
+      padding: 40px;
+      text-align: center;
+    }
+    .products {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .product {
+      background-color: #fff;
+      padding: 20px;
+      width: 200px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    footer {
+      background-color: #222;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>M.Reda Shop</h1>
+    <p>Mode pour Hommes & Femmes</p>
+  </header>
+
+  <nav>
+    <a href="#">Accueil</a>
+    <a href="#">Hommes</a>
+    <a href="#">Femmes</a>
+    <a href="#">Nouveautés</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section class="section">
+    <h2>Nos Produits</h2>
+    <div class="products">
+      <div class="product">
+        <h3>T-shirt Homme</h3>
+        <p>Confortable et stylé</p>
+        <button>Acheter</button>
+      </div>
+      <div class="product">
+        <h3>Robe Femme</h3>
+        <p>Élégante et moderne</p>
+        <button>Acheter</button>
+      </div>
+      <!-- Ajoute plus de produits ici -->
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 M.Reda Shop. Tous droits réservés.</p>
+  </footer>
+
+</body>
+</html>
